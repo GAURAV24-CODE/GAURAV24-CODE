@@ -1,57 +1,32 @@
 
-<!-- ====================================================== -->
-<!--              GAURAV KUMBHAR | GITHUB PROFILE           -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-<!-- Premium Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,45:4A102A,100:800F2F&height=230&section=header&text=GAURAV%20KUMBHAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20DATA%20SCIENCE%20%7C%20AI%2FML&descSize=17&descAlignY=60&animation=fadeIn" alt="Gaurav Kumbhar"/>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C45B82&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Exploring+Data+Science+%26+Machine+Learning;Building+Data-Driven+Applications;Turning+Raw+Data+into+Meaningful+Insights" alt="Typing animation"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/GAURAV24-CODE">
-<img src="https://img.shields.io/badge/GitHub-GAURAV24--CODE-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/gauravkumbhar24/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-<a href="mailto:kumbhargaurav24@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
-
-**Aspiring Data Analyst | Data Science Enthusiast | Power BI Developer**
-
-*Transforming data into insights, insights into decisions, and ideas into practical solutions.*
-
-</div>
-
----
-
 ## 👨‍💻 About Me
 
 Hello! I'm **Gaurav Kumbhar**, an MCA student passionate about Data Analytics, Data Science, Business Intelligence, and Artificial Intelligence.
 
-I enjoy working with data to discover meaningful patterns, solve analytical problems, develop interactive dashboards, and build machine learning applications.
-
-My focus is on developing practical, industry-relevant technical skills through hands-on projects and continuous learning.
+I enjoy transforming raw data into meaningful insights, developing interactive dashboards, analyzing datasets, and building practical technology solutions.
 
 - 🎓 Pursuing Master of Computer Applications (MCA).
-- 📊 Interested in Data Analytics, Business Intelligence, and Data Visualization.
+- 📊 Interested in Data Analytics and Business Intelligence.
 - 🐍 Working with Python, SQL, Pandas, and NumPy.
-- 📈 Building interactive dashboards using Power BI and DAX.
-- 🤖 Exploring Machine Learning, predictive analytics, and AI applications.
-- 💡 Continuously improving problem-solving and programming skills.
+- 📈 Exploring Power BI, DAX, and data visualization.
+- 🤖 Learning Machine Learning and AI applications.
+- 💡 Continuously improving my technical and problem-solving skills.
 
-**My professional learning path:**
+**Professional Focus:** Data Analytics → Data Science → Power BI → AI/ML
 
-`Data Analytics → Data Science → Power BI → AI / ML`
+---
+
+## 💼 Professional Experience
+
+### Data Scientist Intern — Rubixe
+
+**August 2025 – November 2025**
+
+- Worked on practical data science and machine learning activities.
+- Used Python and SQL for data preparation and analysis.
+- Practiced data cleaning and exploratory data analysis (EDA).
+- Applied data visualization techniques to understand datasets.
+- Explored feature engineering and machine learning model evaluation.
 
 ---
 
@@ -112,110 +87,25 @@ My focus is on developing practical, industry-relevant technical skills through 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter" alt="Development tools"/>
 </p>
 
-**Core Concepts**
-
-`Data Cleaning` `Exploratory Data Analysis` `SQL Queries` `Data Visualization` `ETL` `Statistics` `Feature Engineering` `Machine Learning` `Model Evaluation` `Dashboard Development`
-
----
-
-## 🚀 Featured Projects
-
-Projects focused on practical applications of Data Analytics, Business Intelligence, Python, and Machine Learning.
-
-### 1. FINTRUST LENDING – Credit Risk Analytics
-
-<a href="https://github.com/GAURAV24-CODE/FinTech-Credit-Risk-Analytics">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-**Category:** Business Intelligence | Financial Analytics
-
-**Technologies:** Power BI, DAX, Power Query, SQL, Python
-
-**Project Highlights:**
-- Developed a credit risk analytics dashboard.
-- Analyzed customer and loan-related information.
-- Created KPIs for total customers, total credit amount, average credit amount, and bad credit rate.
-- Visualized good versus bad credit distribution.
-- Analyzed credit risk by loan purpose and loan duration.
-
----
-
-### 2. Iris Flower Classification – Machine Learning
-
-<a href="https://iriseml.streamlit.app">
-<img src="https://img.shields.io/badge/LIVE_DEMO-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
-</a>
-
-**Category:** Machine Learning | Classification
-
-**Technologies:** Python, Pandas, Scikit-learn, Streamlit
-
-**Project Highlights:**
-- Built a machine learning application for Iris flower classification.
-- Explored the dataset through exploratory data analysis.
-- Trained and compared Logistic Regression, SVM, and Random Forest.
-- Evaluated model performance to identify a suitable classifier.
-- Developed an interactive application using Streamlit.
-
----
-
-### 3. House Price Prediction – Machine Learning
-
-<a href="https://github.com/GAURAV24-CODE/House-Price-Prediction-ML">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-**Category:** Data Science | Regression
-
-**Technologies:** Python, Pandas, Scikit-learn, Streamlit
-
-**Project Highlights:**
-- Developed a machine learning application for house price prediction.
-- Worked with housing data and preprocessing techniques.
-- Built and evaluated regression models.
-- Integrated a trained model into an interactive Streamlit application.
-
----
-
-### 4. SmartEDA – Automated Exploratory Data Analysis
-
-**Category:** Data Analytics | Python | Data Automation
-
-**Technologies:** Python, Pandas, Streamlit, YData Profiling, PostgreSQL
-
-**Project Highlights:**
-- Developing an upload-driven exploratory data analysis application.
-- Designing automated dataset profiling and HTML reports.
-- Working on data quality checks and dynamic visualizations.
-- Planning database-backed dataset and report history.
-
-*Project status: In development.*
-
----
-
-## 💼 Professional Experience
-
-### Data Scientist Intern — Rubixe
-
-**August 2025 – November 2025**
-
-- Worked on practical data science and machine learning activities.
-- Used Python and SQL for data preparation and analysis.
-- Practiced data cleaning and exploratory data analysis.
-- Applied data visualization techniques to understand datasets.
-- Explored feature engineering and machine learning model evaluation.
+**Core Concepts:** Data Cleaning, Exploratory Data Analysis, SQL Queries, Data Visualization, ETL, Statistics, Feature Engineering, Machine Learning, Model Evaluation, Dashboard Development.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Duration |
-|---|---|---|
-| Master of Computer Applications (MCA) | SSBT College of Engineering & Technology, Jalgaon | 2025–2027 (Expected) |
-| Bachelor of Computer Applications (BCA) | M.J. College, Jalgaon | 2022–2025 |
+### Master of Computer Applications (MCA)
 
-**BCA CGPA:** 8.85
+**SSBT College of Engineering & Technology, Jalgaon**
+
+2025 – 2027 (Expected)
+
+### Bachelor of Computer Applications (BCA)
+
+**M.J. College, Jalgaon**
+
+2022 – 2025
+
+**CGPA:** 8.85
 
 ---
 
@@ -284,7 +174,7 @@ Projects focused on practical applications of Data Analytics, Business Intellige
 
 I'm interested in connecting with recruiters, developers, data analysts, data scientists, and technology professionals.
 
-I'm always open to learning opportunities, collaborations, internships, and entry-level career opportunities in Data Analytics, Business Intelligence, Data Science, and AI/ML.
+I'm open to learning opportunities, collaborations, internships, and entry-level career opportunities in Data Analytics, Business Intelligence, Data Science, and AI/ML.
 
 <div align="center">
 
