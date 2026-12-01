@@ -59,7 +59,7 @@ I am interested in entry-level and internship opportunities in:
 | 🐍 Python Development | Python programming, automation, APIs |
 | 🧠 AI / ML | Model development, evaluation, AI applications |
 
-**Open to:** Fresher roles, internships, trainee positions, and entry-level opportunities.
+**Open to:** Fresher roles, internships, trainee positions, and entry-level opportunitiesss
 
 ---
 
