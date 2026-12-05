@@ -34,7 +34,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Gaurav Kumbhar**, an MCA student and aspiring Data Analyst with a strong interest in Data Science, Business Intelligence, Python development, and Artificial Intelligence.
+Hello! I'm Gaurav Kumbhar, an MCA student and aspiring Data Analyst with a strong interest in Data Science, Business Intelligence, Python development, and Artificial Intelligence.
 
 I enjoy transforming raw data into meaningful insights, building interactive dashboards, developing machine learning applications, and solving real-world problems through technology.
 
